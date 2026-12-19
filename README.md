@@ -33,41 +33,47 @@ Sou uma pessoa cega e uso NVDA, VoiceOver e TalkBack. Conheço esses leitores de
 
 #### [Lira](https://github.com/Ani-s-balbino/skills/tree/main/lira)
 
-Skill que orienta agentes de IA a interagir de forma mais acessível com pessoas com deficiência e a considerar a acessibilidade na criação e na avaliação de sites, aplicativos e documentos. Reúne referências como WCAG, ARIA, eMAG e ABNT NBR 17060, além de referências técnicas e cenários de avaliação com apoio de ferramentas como Playwright e axe-core.
+Skill para assistentes de IA que orienta interações mais acessíveis e ajuda a incorporar acessibilidade ao planejamento, design, conteúdo, desenvolvimento e testes. A versão 2.2.0 reúne referências brasileiras e internacionais, fundamentos anticapacitistas, tecnologias assistivas, padrões de componentes, linguagem e voz, além de critérios de QA e cenários de avaliação.
 
-Tecnologias: `Claude Code` · `Playwright` · `axe-core`
+Tecnologias e referências: `Agent Skills` · `WCAG` · `WAI-ARIA` · `Playwright` · `axe-core`.
 
 #### [Videlê](https://github.com/Ani-s-balbino/videle)
 
 Vídeo + ler: uma skill para o Claude Code que lê e interpreta o audiovisual e transforma o conteúdo em informação acessível, organizada e consultável. Combina transcrição, audiodescrição, guia de estudo e linha do tempo para ajudar pessoas cegas e com baixa visão a acompanhar aulas, palestras, tutoriais e outros vídeos, com processamento local sempre que possível.
 
-Tecnologias: `Python` · `Whisper` · `FFmpeg` · `Claude Code`
+Tecnologias: `Python` · `Whisper` · `FFmpeg` · `Claude Code`.
+
+#### [Videlê para Chrome](https://github.com/Ani-s-balbino/Videle-for-chrome-extensions)
+
+Extensão Manifest V3 que acrescenta recursos de compreensão audiovisual ao vídeo aberto na aba: transcrição, audiodescrição falada e sincronizada, transcrição descritiva, índice navegável e chat com referências de tempo. A versão 0.4.11 está em pré-lançamento e ainda não foi publicada na Chrome Web Store.
+
+Tecnologias: `TypeScript` · `Chrome Extensions` · `Gemini API` · `Phonon TTS` · `Vitest`.
 
 #### [CareerFlow](https://github.com/Ani-s-balbino/careerflow)
 
-Conjunto de skills para analisar currículos, avaliar a compatibilidade com vagas e organizar planos de carreira e de estudo. Funciona com Claude Code, Codex, Gemini CLI e GitHub Copilot.
+Conjunto de skills para analisar currículos, avaliar compatibilidade com vagas e organizar planos de carreira e de estudo. Funciona com Claude Code, OpenAI Codex, Gemini CLI e GitHub Copilot no VS Code, com limites de compatibilidade documentados por plataforma.
 
-Tecnologias: `Python` · `Agent Skills`
+Tecnologias: `Python` · `Agent Skills` · `PowerShell` · `Bash`.
 
-### Aplicativos que desenvolvi até o momento
+### Aplicativos
 
 #### [Leitor QR Acessível para Android](https://github.com/Ani-s-balbino/LeitorQRAcessivel)
 
-Aplicativo em Kotlin que ajuda pessoas cegas a localizar, enquadrar e ler QR Codes com orientações por voz, bipes e vibração. Inclui ações para abrir, copiar e compartilhar o conteúdo lido.
+Aplicativo em Kotlin que ajuda pessoas cegas a localizar, enquadrar e ler QR Codes com orientações por voz, bipes e vibração. Inclui ações para abrir, copiar e compartilhar o conteúdo lido. A versão 1.4.0 está disponível como pré-lançamento para testes.
 
-Tecnologias: `Kotlin` · `Android` · `TalkBack`
+Tecnologias: `Kotlin` · `Android` · `TalkBack`.
 
 #### [Leitor QR Acessível para iOS](https://github.com/Ani-s-balbino/LeitorQRAcessivel-iOS)
 
-Versão para iPhone, desenvolvida em Swift, com orientação por voz, bipes e vibração e suporte ao VoiceOver.
+Versão para iPhone, desenvolvida em SwiftUI, com orientação por voz, bipes e vibração e suporte ao VoiceOver. O projeto configura a versão 1.4.0 e possui workflow de compilação para o simulador iOS.
 
-Tecnologias: `Swift` · `iOS` · `VoiceOver`
+Tecnologias: `Swift` · `SwiftUI` · `iOS` · `VoiceOver` · `XcodeGen`.
 
 #### [Biblioteca Online](https://github.com/Ani-s-balbino/biblioteca-online)
 
-Aplicativo Android desenvolvido com React Native e Expo como projeto de conclusão do curso técnico no IFSULDEMINAS. Foi pensado para uso com TalkBack e reúne empréstimos de livros físicos, digitais, audiolivros e obras em braile, além de recursos para clubes de leitura. A biblioteca não existe de verdade: foi criada apenas para fins educacionais. Fiz a modelagem descritiva das telas e desenvolvi o projeto.
+Protótipo acadêmico de aplicativo Android, desenvolvido com React Native e Expo como projeto de conclusão do curso técnico no IFSULDEMINAS. Foi pensado para uso com TalkBack e reúne fluxos demonstrativos de empréstimos de livros físicos, digitais, audiolivros e obras em braile, além de clubes de leitura. Não possui backend nem representa uma biblioteca em operação: os dados são locais e algumas respostas são simuladas. Fiz a modelagem descritiva das telas e desenvolvi o projeto.
 
-Tecnologias: `React Native` · `Expo` · `Jest` · `Playwright`
+Tecnologias: `React Native` · `Expo` · `AsyncStorage` · `Jest` · `Playwright`.
 
 ### Meu primeiro código
 
@@ -75,15 +81,15 @@ Tecnologias: `React Native` · `Expo` · `Jest` · `Playwright`
 
 Jogo de adivinhação criado durante meus estudos de lógica de programação na Alura, com retorno em áudio para tornar a interação mais acessível. [Jogar no navegador](https://ani-s-balbino.github.io/numero-secreto/).
 
-Tecnologias: `HTML` · `CSS` · `JavaScript`
+Tecnologias: `HTML` · `CSS` · `JavaScript`.
 
 ## Atuação e conhecimentos
 
 | Área | O que inclui |
-| --- | --- |
+|---|---|
 | Qualidade de software | Análise de requisitos, planejamento e execução de testes manuais, investigação de problemas, validação de correções, documentação de resultados e auditoria |
 | Acessibilidade digital | Avaliação de aplicações web e mobile, identificação de barreiras e validação de experiências com teclado e tecnologias assistivas |
-| Diretrizes e padrões | WCAG 2.1 e 2.2, WAI-ARIA, eMAG e ABNT NBR 17060 |
+| Diretrizes e padrões | WCAG 2.1 e 2.2, WAI-ARIA, eMAG e normas ABNT aplicáveis a web e aplicativos móveis |
 | Tecnologias assistivas | NVDA, TalkBack e VoiceOver |
 | Testes e ferramentas | Playwright, axe-core, Jest e unittest |
 | Desenvolvimento | Python, JavaScript, Kotlin, Swift, HTML, CSS e React Native com Expo |
